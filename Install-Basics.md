@@ -3,8 +3,13 @@ add missing public keys - *not sure why*
 
     apt-key adv --recv-keys --keyserver keyserver.ubuntu.com xxx
 
+install useful utilities
+
     apt-get install dialog (or whiptail)
     apt-get install apt-utils
+
+upgrade packages
+
     apt-get upgrade
 
 install various utilities
