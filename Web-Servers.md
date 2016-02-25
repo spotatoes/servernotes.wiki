@@ -34,7 +34,7 @@ restart fpm
 
 ---
 
-##Install apache
+##Install Apache
 
     apt-get install apache2
 
