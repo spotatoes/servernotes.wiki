@@ -1,7 +1,9 @@
-#Databases
+#Install Databases
 - [MySQL](#install-mysql)
 - [MariaDB](#install-mariadb)
 - [SQLite](#install-sqlite)
+
+---
 
 ##Install MySQL
 
