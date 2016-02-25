@@ -1,8 +1,6 @@
 #Install Web Apps
 
-    - [MySQL](./Databases#install-mysql)
-    - [MariaDB](./Databases#install-mariadb)
-    - [SQLite](./Databases#install-sqlite)
+- [Adminer](./Web-Apps#install-adminer)
 
 ---
 
