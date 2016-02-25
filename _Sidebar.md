@@ -1,5 +1,5 @@
 - [First Steps](./First-Steps)
 - [SSH Key Login](./SSH-Key-Login)
 - [Install Basics](./Install-Basics)
-- Web Servers
-    - [Nginx](./Nginx)
+- [Web Servers](./Web-Servers)
+    - [Nginx](./Web-Servers#install-nginx)
