@@ -6,3 +6,5 @@
     - [Apache](./Web-Servers#install-apache)
 - [Databases](./Databases)
     - [MySQL](./Databases#install-mysql)
+    - [MariaDB](./Databases#install-mariadb)
+    - [SQLite](./Databases#install-sqlite)
