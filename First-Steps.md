@@ -23,25 +23,6 @@ add string below to end of final Defaults line and save
 
 <https://help.ubuntu.com/community/RootSudoTimeout>
 
------------------------------------------
-
-#install apache
-apt-get install apache2
-#enable rewrite module
-a2enmod rewrite
-sudo service apache2 restart
-#set ServerName in conf
-sudo nano /etc/apache2/sites-available/000-default.conf
-#uncomment ServerName and add top level domain name
-
-#php
-sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-cli
-sudo apt-get install php5-curl && sudo apt-get install php5-tidy
-
-#optional
-nano /etc/apache2/mods-enabled/dir.conf
-service apache2 reload
-
 --------------------------------------------
 
 #MySQL
