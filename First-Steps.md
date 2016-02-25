@@ -1,5 +1,3 @@
-#first steps
-
     apt-get update
     apt-get upgrade
     apt-get dist-upgrade
@@ -9,7 +7,7 @@
 
     adduser gabriel
 
-/* adduser gabriel www-data
+not sure about this `adduser gabriel www-data`
 
 add user to sudo group
 
@@ -23,61 +21,7 @@ add string below to end of final Defaults line and save
 
     ,timestamp_timeout=X
 
-https://help.ubuntu.com/community/RootSudoTimeout
-
----
-
-#login with ssh key
-
-- run puttygen.exe with parameters SSH-2 RSA and 2048 bits
-- generate a Key passhphrase using KeePass and enter it in (??? use existing user's password???)puttygen
-- save public and private keys locally
-- add private key to entry in KeePass as Attachment
-- add public key to server:
-    - first make directory .shh in /home/user
-
-    cd /home/gabriel/.ssh
-    sudo nano authorized_keys
-
-- paste the Public key as long text string into nano and save
-- ensure all files are not group or world writeable
-
-    chmod go-w $HOME $HOME/.ssh $HOME/.ssh/authorized_keys
-
-- change config
-
-    sudo nano /etc/ssh/sshd_config
-
-- change following values
-
-    RSAAuthentication yes
-    PubkeyAuthentication yes
-    ChallengeResponseAuthentication no
-    PasswordAuthentication no
-
-- reload ssh
-
-    sudo /etc/init.d/ssh reload
-
--------------------------------------
-
-#add missing public keys
-apt-key adv --recv-keys --keyserver keyserver.ubuntu.com xxx
-
-apt-get install dialog (or whiptail)
-apt-get install apt-utils
-apt-get upgrade
-
-#install various utilities
-apt-get install nano
-apt-get install curl
-apt-get install cron
-apt-get install unzip
-apt-get install git
-apt-get --reinstall install bsdutils
-
-#to use ppa on minimal ubuntu
-apt-get install software-properties-common
+<https://help.ubuntu.com/community/RootSudoTimeout>
 
 -----------------------------------------
 
