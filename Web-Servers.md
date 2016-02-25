@@ -31,3 +31,42 @@ uncomment and change 1 to 0 here
 restart fpm
 
     service php5-fpm restart
+
+---
+
+##Install apache
+
+    apt-get install apache2
+
+enable rewrite module
+
+    a2enmod rewrite
+    sudo service apache2 restart
+
+set `ServerName` in config
+
+    sudo nano /etc/apache2/sites-available/000-default.conf
+
+uncomment `ServerName` and replace default with top level domain name
+
+###Instal PHP (optional)
+
+install PHP (php5)
+
+    sudo apt-get install php5
+
+
+    sudo apt-get install libapache2-mod-php5 php5-mcrypt php5-cli
+
+install useful php extensions
+
+    sudo apt-get install php5-curl
+    sudo apt-get install php5-tidy
+
+*edit config ??*(optional)
+
+    nano /etc/apache2/mods-enabled/dir.conf
+
+reload apache
+
+    service apache2 reload
