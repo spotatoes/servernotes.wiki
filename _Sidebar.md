@@ -1,4 +1,3 @@
-- [Contents](./Contents)
 - [First Steps](./First-Steps)
 - [SSH Key Login](./SSH-Key-Login)
 - [Install Basics](./Install-Basics)
