@@ -1,4 +1,9 @@
-#Install Nginx
+#Web Servers
+[Nginx](#install-nginx)
+
+[Apache](#install-apache)
+
+##Install Nginx
 add the official ppa
 
     add-apt-repository ppa:nginx/stable
@@ -10,7 +15,7 @@ install nginx
     apt-get update
     apt-get install nginx
 
-##Install fpm (optional)
+###Install fpm (optional)
 install php-fpm
 
     apt-get install php5-fpm
