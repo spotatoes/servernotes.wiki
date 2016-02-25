@@ -25,25 +25,6 @@ add string below to end of final Defaults line and save
 
 -----------------------------------------
 
-#install nginx
-add-apt-repository ppa:nginx/stable
-OR
-add-apt-repository ppa:nginx/development
-apt-get update
-apt-get install nginx
-
-#install php-fpm
-apt-get install php5-fpm
-
-#fix security issue
-nano /etc/php5/fpm/php.ini
-#uncomment and change 1 to 0 here
-cgi.fix_pathinfo=0
-
-service php5-fpm restart
-
------------------------------------------
-
 #install apache
 apt-get install apache2
 #enable rewrite module
