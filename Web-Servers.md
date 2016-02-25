@@ -1,7 +1,8 @@
 #Web Servers
-[Nginx](#install-nginx)
+- [Nginx](#install-nginx)
+- [Apache](#install-apache)
 
-[Apache](#install-apache)
+---
 
 ##Install Nginx
 add the official ppa
