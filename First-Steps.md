@@ -23,34 +23,7 @@ add string below to end of final Defaults line and save
 
 <https://help.ubuntu.com/community/RootSudoTimeout>
 
---------------------------------------------
-
-#MySQL
-apt-get install mysql-server php5-mysql
-mysql_install_db
-mysql_secure_installation
-
-#Change MySQL password when logged in
-SET PASSWORD = PASSWORD('newpassword');
-
-##exit MySQL shell
-exit
-
----------------------------------------------
-
-#MariaDB - just visit https://downloads.mariadb.org/mariadb/repositories/
-apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0xcbcb082a1bb943db
-add-apt-repository 'deb http://lon1.mirrors.digitalocean.com/mariadb/repo/10.1/ubuntu vivid main'
-apt-get update
-
------------------------------
-
-#sqlite
-apt-get install sqlite3 libsqlite3-dev
-
-#adminer
-cd /var/www/html
-wget http://downloads.sourceforge.net/adminer/adminer-4.2.1-mysql-en.php
+---
 
 #nodejs
 curl -sL https://deb.nodesource.com/setup | sudo bash -
