@@ -4,3 +4,5 @@
 - [Web Servers](./Web-Servers)
     - [Nginx](./Web-Servers#install-nginx)
     - [Apache](./Web-Servers#install-apache)
+- [Databases](./Databases)
+    - [MySQL](./Databases#install-mysql)
