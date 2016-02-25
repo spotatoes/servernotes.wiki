@@ -3,3 +3,4 @@
 - [Install Basics](./Install-Basics)
 - [Web Servers](./Web-Servers)
     - [Nginx](./Web-Servers#install-nginx)
+    - [Apache](./Web-Servers#install-apache)
