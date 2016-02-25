@@ -8,3 +8,5 @@
     - [MySQL](./Databases#install-mysql)
     - [MariaDB](./Databases#install-mariadb)
     - [SQLite](./Databases#install-sqlite)
+- [Web Apps](./Web-Apps)
+    - [Adminer](./Web-Apps#adminer)
