@@ -27,3 +27,36 @@ add `ServerName` in `/etc/apache2/sites-available/000-default.conf`
 ensure all domains in `/etc/letsencrypt/gabrielcli.ini` have an Apache VirtualHost file
 
     ./letsencrypt-auto -c gabrielcli.ini
+
+---
+
+##Install Node.js
+
+install Node.js 5 using bash script
+
+    curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
+    sudo apt-get install -y nodejs
+
+install build tools (for compiling and installing native add-ons from npm)
+
+    sudo apt-get install -y build-essential
+
+_instructions for installing npm???_
+
+---
+
+##Install Python
+
+install pip
+
+download installer
+
+    wget https://bootstrap.pypa.io/get-pip.py
+
+run pip installer
+
+    python3 get-pip.py
+
+stop python script while running
+
+    Ctrl+C
