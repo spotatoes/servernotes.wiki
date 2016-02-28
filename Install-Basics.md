@@ -3,22 +3,22 @@ add missing public keys - *not sure why*
 
     sudo apt-key adv --recv-keys --keyserver keyserver.ubuntu.com xxx
 
-install useful utilities
+install [dialog](http://invisible-island.net/dialog/dialog.html), an alternative to `whiptail`
 
     sudo apt-get install dialog
 
--OR-
-
-    sudo apt-get install whiptail
-
     sudo apt-get install apt-utils
 
-install various utilities
+install [nano](http://www.nano-editor.org/) text editor
 
     sudo apt-get install nano
+
+install [UnZip](http://www.info-zip.org/UnZip.html) compression utility
+
+    sudo apt-get install unzip
     sudo apt-get install curl
     sudo apt-get install cron
-    sudo apt-get install unzip
+
     sudo apt-get install git
 
 *useful for python/pip stuff?*
