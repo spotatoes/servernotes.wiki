@@ -57,7 +57,7 @@ install [nginx](http://nginx.org/)
     apt-get update
     apt-get install nginx
 
-###Install fpm (optional)
+###Install FastCGI Process Manager for PHP (optional)
 install php-fpm
 
     apt-get install php5-fpm
