@@ -1,7 +1,4 @@
-#Install Basics
-add missing public keys - *not sure why*
-
-    sudo apt-key adv --recv-keys --keyserver keyserver.ubuntu.com xxx
+##Install Basics
 
 install [dialog](http://invisible-island.net/dialog/dialog.html) - an alternative to `whiptail`
 
@@ -33,7 +30,7 @@ install software-properties-common to use any `ppa` on `ubuntu-minimal`
 
 ---
 
-###Not important/required?
+##Not important/required?
 
 apt-utils - already included in `ubuntu-minimal`?
 
@@ -43,7 +40,13 @@ bsdutils - already included in `ubuntu-minimal` - *useful for python/pip stuff?*
 
     sudo apt-get --reinstall install bsdutils
 
+add missing public keys - *not sure why*
+
+    sudo apt-key adv --recv-keys --keyserver keyserver.ubuntu.com xxx
+
 ---
+
+##Reference
 
 list of packages included in `ubuntu-minimal`
 
