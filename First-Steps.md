@@ -68,8 +68,6 @@ curl -sL https://deb.nodesource.com/setup | sudo bash -
 apt-get install nodejs
 apt-get install build-essential
 apt-ge??????
-#git
-apt-get install git
 
 ---------------------------------------------
 
@@ -80,24 +78,6 @@ Ctrl+C
 #pip
 wget https://bootstrap.pypa.io/get-pip.py
 python3 get-pip.py
-
---------------------------------------------------------
-
-#lets encrypt
-
-pip install pyopenssl ndg-httpsclient pyasn1
-
-https://www.digitalocean.com/community/tutorials/how-to-create-a-ssl-certificate-on-apache-for-ubuntu-12-04
-
-#lets encrypt2
-apt-get install git
-cd /etc
-git clone https://github.com/letsencrypt/letsencrypt
-cd letsencrypt
-#create gabrielcli.ini in /etc/letsencrypt
-#add ServerName in /etc/apache2/sites-available/000-default.conf
-#ensure all domains in gabrielcli.ini have an Apache VirtualHost file
-./letsencrypt-auto -c gabrielcli.ini
 
 ---------------------------------------------
 
