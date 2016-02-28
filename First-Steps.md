@@ -60,23 +60,3 @@ copy directory and all contents (i.e. recursively)
 symlink file
 
     ln -s "fullpathoforigin" "fullpathofdestination"
-
----------------------------------------------
-
-Pi-hole
-#install raspbian lite (jessie or above)
-#set up static ip on local network
-#ssh using: pi raspberry
-curl -L install.pi-hole.net | bash
-#configure devices to use the static ip as their primary DNS server
-#run namebench https://code.google.com/p/namebench/
-#open /etc/dnsmasq.conf and uncomment/change following lines
-domain-needed
-bogus-priv
-no-resolv
-server=208.67.222.222
-server=208.67.220.220
-interface=eth0
-listen-address=127.0.0.1
-cache-size=10000
-log-queries
