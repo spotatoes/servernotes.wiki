@@ -26,7 +26,9 @@ install [PHP](http://php.net/) (php5)
     sudo apt-get install php5
 
 
-    sudo apt-get install libapache2-mod-php5 php5-mcrypt php5-cli
+    sudo apt-get install libapache2-mod-php5
+    sudo apt-get install php5-mcrypt
+    sudo apt-get install php5-cli
 
 install useful PHP (php5) extensions
 
@@ -43,7 +45,7 @@ reload Apache
 
 ---
 
-##Install Nginx
+##Install nginx
 add the official ppa
 
     add-apt-repository ppa:nginx/stable
