@@ -81,24 +81,6 @@ Ctrl+C
 wget https://bootstrap.pypa.io/get-pip.py
 python3 get-pip.py
 
-----------------------------------------------
-
-#grav
-download and extract a skeleton
-run this shell script to fix broken permissions:
-
-#!/bin/sh
-chown www-data:www-data .
-chown -R www-data:www-data *
-find . -type f | xargs chmod 664
-find ./bin -type f | xargs chmod 775
-find . -type d | xargs chmod 775
-find . -type d | xargs chmod +s
-umask 0002
-
-#or substitute user with appropriate user from NFS, or just:
-chgrp -R web gravinstalldirectory
-
 --------------------------------------------------------
 
 #lets encrypt
