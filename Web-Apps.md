@@ -1,8 +1,10 @@
 #Install Web Apps
 
 - [Adminer](./Web-Apps#install-adminer)
+- [Baikal](./Web-Apps#install-baikal)
 - [CherryMusic](./Web-Apps#install-cherrymusic)
 - [Wallabag](./Web-Apps#install-wallabag)
+- [Unmark](./Web-Apps#install-unmark)
 
 ---
 
@@ -28,6 +30,15 @@ navigate to appropriate adminer url in browser
 
 ---
 
+##Install Baikal
+
+delete and recreate the empty file called `ENABLE_INSTALL` in the `Specific` folder if necessary
+
+make sure `Specific` is writeable
+
+    chown -R www-data:www-data /var/www/baikal/Specific
+
+---
 
 ##Install CherryMusic
 
@@ -123,3 +134,21 @@ create database called `databasename` as root MySQL user
     exit
 
 navigate to wallabag installation via browser to finish installation
+
+---
+
+##Install Unmark
+
+navigate to folder containing web root
+
+    cd /var/www/
+
+download latest version with git
+
+    git clone -b master https://github.com/plainmade/unmark.git
+
+copy `/application/config/database-sample.php` to `/application/config/database.php`
+
+fill in proper database credentials in `/application/config/database.php`
+
+navigate to unmark installation via browser to finish installation
