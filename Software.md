@@ -39,6 +39,10 @@ install Node.js 5 using bash script
     curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
     sudo apt-get install -y nodejs
 
+install npm - Node.js package manager
+
+    sudo apt-get install npm
+
 install build tools (for compiling and installing native add-ons from npm)
 
     sudo apt-get install -y build-essential
