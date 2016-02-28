@@ -30,3 +30,9 @@ install [git](http://git-scm.com/) - version control system
 install software-properties-common to use any `ppa` on `ubuntu-minimal`
 
     sudo apt-get install software-properties-common
+
+---
+
+list of packages included in `ubuntu-minimal`
+
+<http://packages.ubuntu.com/trusty/ubuntu-minimal>
