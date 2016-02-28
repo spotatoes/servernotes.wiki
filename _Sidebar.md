@@ -18,3 +18,5 @@
     - [Unmark](./Web-Apps#install-unmark)
 - [Shells](./Shells)
     - [fish](./Shells#install-fish)
+- [Raspbery Pi](./Raspberry-Pi)
+    - [Pi-hole](./Raspberry-Pi#install-pi-hole)
