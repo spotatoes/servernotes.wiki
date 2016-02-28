@@ -27,7 +27,7 @@ OR find the php file which only has English language and MySQL database support 
 
 find name of adminer file *???*
 
-   ls
+    ls
 
 navigate to appropriate adminer url in browser
 
@@ -84,8 +84,6 @@ need to update instructions with <http://fomori.org/blog/?p=687>
 install dependencies
 
     sudo apt-get install imagemagick php5-imagick vorbis-tools lame flac
-
-_install python3??_
 
 create `cherrymusic` user for running CherryMusic
 
