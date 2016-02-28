@@ -1,4 +1,7 @@
 - [First Steps](./First-Steps)
+    - [Working with packages](./First-Steps#working-with-packages)
+    - [Working with users](./First-Steps#working-with-users)
+    - [Working with directories](./First-Steps#working-with-directories)
 - [SSH Key Login](./SSH-Key-Login)
 - [Install Basics](./Install-Basics)
 - [Web Servers](./Web-Servers)
