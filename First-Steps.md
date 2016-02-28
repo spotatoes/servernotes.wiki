@@ -61,24 +61,6 @@ symlink file
 
     ln -s "fullpathoforigin" "fullpathofdestination"
 
----
-
-#nodejs
-curl -sL https://deb.nodesource.com/setup | sudo bash -
-apt-get install nodejs
-apt-get install build-essential
-apt-ge??????
-
----------------------------------------------
-
-#python and pip
-#stop python
-Ctrl+C
-
-#pip
-wget https://bootstrap.pypa.io/get-pip.py
-python3 get-pip.py
-
 ---------------------------------------------
 
 Pi-hole
