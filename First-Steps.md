@@ -1,27 +1,61 @@
+##Working with packages
+##Working with users
+
+---
+##Working with packages
+
     apt-get update
     apt-get upgrade
     apt-get dist-upgrade
     apt-get autoremove
+    apt-get remove packagename
+    apt-get purge packagename
+
+---
+
+##Working with users
+
+install `sudo` to allow noral users to use root commands
 
     apt-get install sudo
+
+add a user called `gabriel`
 
     adduser gabriel
 
 not sure about this `adduser gabriel www-data`
 
-add user to sudo group
+    useradd -g www-data gabriel
 
-    sudo adduser <username> sudo
+add user `gabriel` to group `sudo`
 
-disable sudo timeout, so only have to provide password once per session
+    sudo adduser gabriel sudo
+
+disable `sudo` timeout, so only have to provide password once per session
 
     sudo visudo
 
-add string below to end of final Defaults line and save
+add string below to end of final `Defaults` line and save
 
     ,timestamp_timeout=X
 
 <https://help.ubuntu.com/community/RootSudoTimeout>
+
+---
+
+##Working with directories
+
+remove directory `/var/www/freshrss` and all contents (i.e. recursively)
+
+    sudo rm -rf /var/www/freshrss
+
+copy directory and all contents (i.e. recursively)
+
+    cp -a fullpathoforigin fullpathordestination
+
+symlink file
+
+    ln -s "fullpathoforigin" "fullpathofdestination"
 
 ---
 
@@ -45,44 +79,6 @@ python3 get-pip.py
 
 ----------------------------------------------
 
-#freshrss
-apt-get install php5-curl php5-gmp php5-sqlite php5-mysql
-cd /var/www
-wget https://github.com/FreshRSS/FreshRSS/archive/master.zip
-unzip master.zip
-mv FreshRSS-master freshrss
-rm master.zip
-
-chgrp www-data /var/www/html/freshrss/data/cache
-chmod g+w /var/www/html/freshrss/data/cache
-chgrp www-data /var/www/html/freshrss/data/users
-chmod g+w /var/www/html/freshrss/data/users
-chgrp www-data /var/www/html/freshrss/data/favicons
-chmod g+w /var/www/html/freshrss/data/favicons
-chgrp www-data /var/www/html/freshrss/data/persona
-chmod g+w /var/www/html/freshrss/data/persona
-chgrp www-data /var/www/html/freshrss/data
-chmod g+w /var/www/html/freshrss/data
-chgrp www-data /var/www/html/freshrss/data/tokens
-chmod g+w /var/www/html/freshrss/data/tokens
-
-OR
-
-chgrp www-data /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
-chmod g+w /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
-
-mv /var/www/html/freshrss /usr/share/freshrss
-ln -s /usr/share/freshrss/p /var/www/html/freshrss/
-
-crontab -u www-data -e
-20 * * * * php /var/www/html/freshrss/app/actualize_script.php > /tmp/FreshRSS.log 2>&1
-
------------------------------------------------
-
-useradd -g www-data gabriel
-
------------------------------------------------
-
 #grav
 download and extract a skeleton
 run this shell script to fix broken permissions:
@@ -98,27 +94,6 @@ umask 0002
 
 #or substitute user with appropriate user from NFS, or just:
 chgrp -R web gravinstalldirectory
-
-----------------------------------------------------
-
-#remove directory and all contents
-rm -rf directoryname
-eg sudo rm -rf /var/www/freshrss
-
-#copy directory and all contents
-cp -a directoryname
-
-#copy directory and all contents
-cp -a fullpathoforigin fullpathordestination
-
-#symlink file
-ln -s "fullpathoforigin" "fullpathofdestination"
-
-------------------------------------------------------
-
-#apt-get remove packagename
-#apt-get purge packagename
-#apt-get autoremove
 
 --------------------------------------------------------
 
@@ -139,23 +114,6 @@ cd letsencrypt
 ./letsencrypt-auto -c gabrielcli.ini
 
 ----------------------------------------------------
-
-#ajenti
-wget http://repo.ajenti.org/debian/key -O- | sudo apt-key add -
-echo "deb http://repo.ajenti.org/ng/debian main main ubuntu" | sudo tee -a /etc/apt/sources.list
-sudo apt-get update && sudo apt-get install ajenti
-sudo service ajenti restart
-
-Edit /etc/ajenti/config.json to ensure your ip is in host eg.
-"host": "101.101.101.101",
-
-Change line 84 of /usr/lib/python2.7/dist-packages/gevent/ssl.py to ctx = __ssl__.SSLContext(ssl_version)
-
-service ajenti restart
-
-visit https://server.com:8000 use root & admin
-
-----------------------------------------------
 
 #fish
 #allow for installing ppa if using ubuntu-minimal
