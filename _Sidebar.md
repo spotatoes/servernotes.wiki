@@ -14,6 +14,7 @@
     - [Baikal](./Web-Apps#install-baikal)
     - [CherryMusic](./Web-Apps#install-cherrymusic)
     - [FreshRSS](./Web-Apps#install-freshrss)
+    - [Grav](./Web-Apps#install-grav)
     - [Wallabag](./Web-Apps#install-wallabag)
     - [Unmark](./Web-Apps#install-unmark)
 - [Software](./Software)
