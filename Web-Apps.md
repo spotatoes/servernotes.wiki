@@ -27,7 +27,6 @@ navigate to appropriate adminer url in browser
 
 ---
 
---------------------------------------
 
 # Install CherryMusic
 
@@ -43,7 +42,7 @@ _install python3??_
 
 install dependencies
 
-sudo apt-get install imagemagick php5-imagick vorbis-tools lame flac
+    sudo apt-get install imagemagick php5-imagick vorbis-tools lame flac
 
 setup CherryMusic on a free port
 
@@ -74,3 +73,7 @@ _(???)_ `crontab cherrymusic`
 add line to crontab
 
     @reboot cd /path/to/your/cherrymusic/installation ; (python3 cherrymusic &)
+
+navigate to appropriate port in browser
+
+need to add instructions about setting up VirtualHost and subdomain
