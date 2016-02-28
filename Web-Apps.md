@@ -4,6 +4,7 @@
 - [Ajenti](./Web-Apps#install-ajenti)
 - [Baikal](./Web-Apps#install-baikal)
 - [CherryMusic](./Web-Apps#install-cherrymusic)
+- [FreshRSS](./Web-Apps#install-freshrss)
 - [Wallabag](./Web-Apps#install-wallabag)
 - [Unmark](./Web-Apps#install-unmark)
 
@@ -77,6 +78,22 @@ make sure `Specific` is writeable
 
 ##Install CherryMusic
 
+need to update instructions with <http://fomori.org/blog/?p=687>
+
+install dependencies
+
+    sudo apt-get install imagemagick php5-imagick vorbis-tools lame flac
+
+_install python3??_
+
+create `cherrymusic` user for running CherryMusic
+
+    adduser cherrymusic
+
+switch to using shell as `cherrymusic` user
+
+    su cherrymusic
+
 navigate to folder containing web root
 
     cd /var/www/
@@ -84,12 +101,6 @@ navigate to folder containing web root
 download latest version with git
 
     git clone -b master https://github.com/devsnd/cherrymusic.git
-
-_install python3??_
-
-install dependencies
-
-    sudo apt-get install imagemagick php5-imagick vorbis-tools lame flac
 
 setup CherryMusic on a free port
 
@@ -123,7 +134,73 @@ add line to crontab
 
 navigate to appropriate port in browser
 
-need to add instructions about setting up VirtualHost and subdomain
+!! need to add instructions about setting up VirtualHost and subdomain
+
+(will not work with .wma files on Ubuntu 14 or lower see <http://fomori.org/cherrymusic/Setup%20Guide.html>)
+
+---
+
+##Install Freshrss
+
+install `php5` module dependencies
+
+   sudo apt-get install php5-curl php5-gmp php5-sqlite php5-mysql
+
+navigate to web root
+
+    cd /var/www/html
+
+download latest version from Github
+
+    wget https://github.com/FreshRSS/FreshRSS/archive/master.zip
+
+extract Freshrss using `unzip`
+
+    unzip master.zip
+
+rename extracted directory `FreshRSS-master` using `mv`
+
+    mv FreshRSS-master freshrss
+
+delete downloaded archive
+
+    rm master.zip
+
+ensure relevant directories are writeable by Freshrss
+
+    chgrp www-data /var/www/html/freshrss/data/cache
+    chmod g+w /var/www/html/freshrss/data/cache
+    chgrp www-data /var/www/html/freshrss/data/users
+    chmod g+w /var/www/html/freshrss/data/users
+    chgrp www-data /var/www/html/freshrss/data/favicons
+    chmod g+w /var/www/html/freshrss/data/favicons
+    chgrp www-data /var/www/html/freshrss/data/persona
+    chmod g+w /var/www/html/freshrss/data/persona
+    chgrp www-data /var/www/html/freshrss/data
+    chmod g+w /var/www/html/freshrss/data
+    chgrp www-data /var/www/html/freshrss/data/tokens
+    chmod g+w /var/www/html/freshrss/data/tokens
+
+OR (using globbing - only for `bash`??)
+
+    chgrp www-data /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
+    chmod g+w /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
+
+move installation to `/usr/share`
+
+    mv /var/www/html/freshrss /usr/share/freshrss
+
+symlink only the required folder `/p` to the web root
+
+    ln -s /usr/share/freshrss/p /var/www/html/freshrss/
+
+schedule updates using `cron`, open `cron` as user `www-data`
+
+    crontab -u www-data -e
+
+add following line and save
+
+    20 * * * * php /var/www/html/freshrss/app/actualize_script.php > /tmp/FreshRSS.log 2>&1
 
 ---
 
