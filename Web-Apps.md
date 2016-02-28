@@ -2,6 +2,7 @@
 
 - [Adminer](./Web-Apps#install-adminer)
 - [CherryMusic](./Web-Apps#install-cherrymusic)
+- [Wallabag](./Web-Apps#install-wallabag)
 
 ---
 
@@ -28,7 +29,7 @@ navigate to appropriate adminer url in browser
 ---
 
 
-# Install CherryMusic
+##Install CherryMusic
 
 navigate to folder containing web root
 
@@ -77,3 +78,48 @@ add line to crontab
 navigate to appropriate port in browser
 
 need to add instructions about setting up VirtualHost and subdomain
+
+---
+
+##Install Wallabag
+
+navigate to web root directory
+
+    cd /var/www/html
+
+download latest version
+
+    wget http://wllbg.org/latest
+
+unzip Wallabag
+
+    unzip latest
+
+rename the extracted directory with `mv`
+
+e.g. `mv wallabag-1.9.1 wallabag`
+
+install Twig for Wallabag
+
+    cd wallabag
+
+download Composer
+
+    curl -s http://getcomposer.org/installer | php
+
+install Composer
+
+    php composer.phar install
+
+let web server write to wallabag
+
+    chown -R www-data:www-data /var/www/html/wallabag
+
+create database called `databasename` as root MySQL user
+
+    mysql -p -u root
+    CREATE DATABASE databasename;
+    GRANT ALL PRIVILEGES ON `databasename`.* TO 'databaseuser'@'localhost' IDENTIFIED BY 'mypassword';
+    exit
+
+navigate to wallabag installation via browser to finish installation
