@@ -5,6 +5,7 @@
 - [Baikal](./Web-Apps#install-baikal)
 - [CherryMusic](./Web-Apps#install-cherrymusic)
 - [FreshRSS](./Web-Apps#install-freshrss)
+- [Grav](./Web-Apps#install-grav)
 - [Wallabag](./Web-Apps#install-wallabag)
 - [Unmark](./Web-Apps#install-unmark)
 
@@ -201,6 +202,33 @@ schedule updates using `cron`, open `cron` as user `www-data`
 add following line and save
 
     20 * * * * php /var/www/html/freshrss/app/actualize_script.php > /tmp/FreshRSS.log 2>&1
+
+---
+
+##Install Grav
+
+download and extract a skeleton
+
+run this bash shell script to fix broken permissions
+
+    #!/bin/sh
+    chown www-data:www-data .
+    chown -R www-data:www-data *
+    find . -type f | xargs chmod 664
+    find ./bin -type f | xargs chmod 775
+    find . -type d | xargs chmod 775
+    find . -type d | xargs chmod +s
+    umask 0002
+
+-OR-
+
+substitute user with appropriate user from NFS
+
+-OR-
+
+change group owner of grav installation directory to `web`
+
+    chgrp -R web gravinstalldirectory
 
 ---
 
