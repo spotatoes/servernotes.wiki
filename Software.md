@@ -62,3 +62,7 @@ run pip installer
 ###stop python script while running
 
     Ctrl+C
+
+###virtual environments
+
+<https://packaging.python.org/en/latest/installing/#creating-and-using-virtual-environments>
