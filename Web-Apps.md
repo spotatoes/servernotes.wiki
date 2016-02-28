@@ -141,7 +141,7 @@ navigate to appropriate port in browser
 
 ---
 
-##Install Freshrss
+##Install FreshRSS
 
 install `php5` module dependencies
 
