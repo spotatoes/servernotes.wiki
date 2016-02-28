@@ -33,26 +33,6 @@ apt-ge??????
 #git
 apt-get install git
 
---------------------------------------
-
-#cherrymusic
-cd /var/www/
-git clone -b master https://github.com/devsnd/cherrymusic.git
-apt-get install imagemagick php5-imagick vorbis-tools lame flac
-#setup
-python3 cherrymusic --setup --port 21402
-#run
-python3 cherrymusic
-#run in background
-(python3 cherrymusic &)
-#find background process
-ps ax | grep python3
-#end background process
-kill <pid>
-#crontab cherrymusic
-nano crontab -e
-@reboot cd /path/to/your/cherrymusic/installation ; (python3 cherrymusic &)
-
 ---------------------------------------------
 
 #unmark
