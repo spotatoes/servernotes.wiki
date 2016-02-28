@@ -49,7 +49,7 @@ _instructions for installing npm???_
 
 ##Install Python
 
-install pip
+###install pip
 
 download installer
 
@@ -59,6 +59,6 @@ run pip installer
 
     python3 get-pip.py
 
-stop python script while running
+###stop python script while running
 
     Ctrl+C
