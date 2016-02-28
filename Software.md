@@ -1,6 +1,6 @@
 #Installing Software
 
-- [Let's Encrypt](./Software#lets-encrypt)
+- [Let's Encrypt](./Software#install-lets-encrypt)
 
 ---
 
