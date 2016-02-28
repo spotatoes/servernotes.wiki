@@ -9,7 +9,7 @@
     - [MariaDB](./Databases#install-mariadb)
     - [SQLite](./Databases#install-sqlite)
 - [Web Apps](./Web-Apps)
-    - [Adminer](./Web-Apps#adminer)
+    - [Adminer](./Web-Apps#install-adminer)
     - [Ajenti](./Web-Apps#install-ajenti)
     - [Baikal](./Web-Apps#install-baikal)
     - [CherryMusic](./Web-Apps#install-cherrymusic)
