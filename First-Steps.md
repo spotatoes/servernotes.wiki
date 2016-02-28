@@ -99,35 +99,6 @@ cd letsencrypt
 #ensure all domains in gabrielcli.ini have an Apache VirtualHost file
 ./letsencrypt-auto -c gabrielcli.ini
 
-----------------------------------------------------
-
-#fish
-#allow for installing ppa if using ubuntu-minimal
-sudo apt-get install python-software-properties
-
-sudo add-apt-repository ppa:fish-shell/nightly-master
-sudo apt-get update
-sudo apt-get install fish
-#change default shell to fish
-chsh -s /usr/local/bin/fish
--- or --
-chsh -s /usr/bin/fish
-#change back
-chsh -s /bin/bash
-
-#install fisherman
-#install dependencies
-apt-get install git
-apt-get install make
-
-curl -sL install.fisherman.sh | fish 
-
-----------------------------------------------
-
-#if locale is broken
-sudo locale-gen en_US en_US.UTF-8
-sudo dpkg-reconfigure locales
-
 ---------------------------------------------
 
 Pi-hole
