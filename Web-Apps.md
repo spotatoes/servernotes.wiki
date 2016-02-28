@@ -1,6 +1,7 @@
 #Install Web Apps
 
 - [Adminer](./Web-Apps#install-adminer)
+- [Ajenti](./Web-Apps#install-ajenti)
 - [Baikal](./Web-Apps#install-baikal)
 - [CherryMusic](./Web-Apps#install-cherrymusic)
 - [Wallabag](./Web-Apps#install-wallabag)
@@ -27,6 +28,40 @@ find name of adminer file *???*
    ls
 
 navigate to appropriate adminer url in browser
+
+---
+
+##Install Ajenti
+
+add Ajenti repository key to Ubuntu (bash only command)
+
+    wget http://repo.ajenti.org/debian/key -O- | sudo apt-key add -
+    echo "deb http://repo.ajenti.org/ng/debian main main ubuntu" | sudo tee -a /etc/apt/sources.list
+
+update repositories
+
+    sudo apt-get update
+
+install Ajenti
+
+    sudo apt-get install ajenti
+
+start(restart) Ajenti
+
+    sudo service ajenti restart
+
+Edit `/etc/ajenti/config.json` to ensure your ip is in host
+eg. `"host": "101.101.101.101",`
+
+Change line 84 of `/usr/lib/python2.7/dist-packages/gevent/ssl.py` to `ctx = __ssl__.SSLContext(ssl_version)`
+
+restart Ajenti
+
+    service ajenti restart
+
+visit `https://server.com:8000`
+
+username is `root` & password is `admin`
 
 ---
 
@@ -102,7 +137,7 @@ download latest version
 
     wget http://wllbg.org/latest
 
-unzip Wallabag
+extract Wallabag with unzip
 
     unzip latest
 
@@ -110,17 +145,17 @@ rename the extracted directory with `mv`
 
 e.g. `mv wallabag-1.9.1 wallabag`
 
-install Twig for Wallabag
+> install Twig for Wallabag
 
-    cd wallabag
+>     cd wallabag
 
-download Composer
+> download Composer
 
-    curl -s http://getcomposer.org/installer | php
+>     curl -s http://getcomposer.org/installer | php
 
-install Composer
+> install Composer
 
-    php composer.phar install
+>     php composer.phar install
 
 let web server write to wallabag
 
