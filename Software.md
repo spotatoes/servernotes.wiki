@@ -6,7 +6,7 @@
 
 ##Install Let's Encrypt
 
-install pyopenssl with pip (don't know why)
+install pyopenssl with pip _(don't know why)_
 
     pip install pyopenssl ndg-httpsclient pyasn1
 
