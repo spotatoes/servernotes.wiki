@@ -35,13 +35,6 @@ apt-get install git
 
 ---------------------------------------------
 
-#unmark
-git clone -b master https://github.com/plainmade/unmark.git
-#Copy /application/config/database-sample.php to /application/config/database.php
-#Fill in proper database credentials in /application/config/database.php
-
----------------------------------------------
-
 #python and pip
 #stop python
 Ctrl+C
@@ -88,26 +81,6 @@ crontab -u www-data -e
 
 useradd -g www-data gabriel
 
----------------------------------------------
-
-#wallabag
-cd /var/www/html
-wget http://wllbg.org/latest
-unzip latest
-mv wallabag-??????? wallabag
-#install twig for wallabag
-cd wallabag
-curl -s http://getcomposer.org/installer | php
-php composer.phar install
-#let web server write to wallabag
-chown -R www-data:www-data /var/www/html/wallabag
-#create database
-mysql -p -u root
-CREATE DATABASE databasename;
-GRANT ALL PRIVILEGES ON `databasename`.* TO 'databaseuser'@'localhost' IDENTIFIED BY 'mypassword';
-exit
-#finish installation via browser /wallabag
-
 -----------------------------------------------
 
 #grav
@@ -146,14 +119,6 @@ ln -s "fullpathoforigin" "fullpathofdestination"
 #apt-get remove packagename
 #apt-get purge packagename
 #apt-get autoremove
-
----------------------------------------------------
-
-#baikal
-delete and recreate the empty file called ENABLE_INSTALL in the Specific folder if necessary
-
-#make sure Specific is writeable
-chown -R www-data:www-data /var/www/baikal/Specific
 
 --------------------------------------------------------
 
