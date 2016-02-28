@@ -1,6 +1,8 @@
 #Installing Software
 
 - [Let's Encrypt](./Software#install-lets-encrypt)
+- [Node.js](./Software#install-nodejs)
+- [Python](./Software#install-python)
 
 ---
 
