@@ -17,4 +17,4 @@
     - [Wallabag](./Web-Apps#install-wallabag)
     - [Unmark](./Web-Apps#install-unmark)
 - [Shells](./Shells)
-    - [fish](./Shells#fish)
+    - [fish](./Shells#install-fish)
