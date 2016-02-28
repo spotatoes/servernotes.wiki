@@ -1,7 +1,11 @@
-##Working with packages
-##Working with users
+#First Steps
+
+- [Working with packages](./First-Steps#working-with-packages)
+- [Working with users](./First-Steps#working-with-users)
+- [Working with directories](./First-Steps#working-with-directories)
 
 ---
+
 ##Working with packages
 
     apt-get update
