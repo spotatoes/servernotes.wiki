@@ -1,4 +1,4 @@
-Installing Shells
+#Installing Shells
 
 - [fish](./Shells#install-fish)
 
