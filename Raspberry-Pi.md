@@ -30,3 +30,12 @@ open `/etc/dnsmasq.conf` and uncomment/change following lines
     listen-address=127.0.0.1
     cache-size=10000
     log-queries
+
+---
+
+##Install Kodi
+
+install Raspbian Lite (Jessie or newer) from https://downloads.raspberrypi.org/raspbian_lite_latest
+
+<http://kodi.wiki/view/HOW-TO:Install_Kodi_on_Raspberry_Pi>
+<http://michael.gorven.za.net/>
