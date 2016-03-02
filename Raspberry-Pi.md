@@ -1,6 +1,7 @@
 #Installing Raspberry Pi Projects
 
 - [Pi-hole](./Raspberry-Pi#install-pi-hole)
+- [Kodi](./Raspberry-Pi#install-kodi)
 
 ---
 ##Install Pi-hole
