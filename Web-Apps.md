@@ -149,6 +149,10 @@ install `php5` module dependencies
     sudo apt-get install php5-sqlite
     sudo apt-get install php5-mysql
 
+restart Apache to load modules
+
+    sudo service apache2 restart
+
 navigate to web root
 
     cd /var/www/html
