@@ -21,11 +21,7 @@ add following line to the new blank .conf file and save (e.g. `ServerName www.gr
 
     ServerName fqdn
 
-`(Old Method)
-
-    sudo nano /etc/apache2/sites-available/000-default.conf
-
-`uncomment `ServerName` and replace default with top level domain name
+(Old Method) `sudo nano /etc/apache2/sites-available/000-default.conf` uncomment `ServerName` and replace default with top level domain name
 
 ###Instal PHP (optional)
 
