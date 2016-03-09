@@ -34,8 +34,8 @@ install [PHP](http://php.net/) (php5)
 
     sudo apt-get install php5
 
+(already installed if apache is installed first `sudo apt-get install libapache2-mod-php5`)
 
-    sudo apt-get install libapache2-mod-php5
     sudo apt-get install php5-mcrypt
     sudo apt-get install php5-cli
 
