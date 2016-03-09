@@ -46,7 +46,7 @@ install useful PHP (php5) extensions
 
 *edit config ??*(optional)
 
-    nano /etc/apache2/mods-enabled/dir.conf
+    sudo nano /etc/apache2/mods-enabled/dir.conf
 
 reload Apache
 
