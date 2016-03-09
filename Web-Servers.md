@@ -1,5 +1,6 @@
 #Web Servers
 - [Apache](#install-apache)
+    - [First Steps](#first-steps)
     - [PHP](#install-php)
 - [Nginx](#install-nginx)
 
@@ -28,6 +29,16 @@ load new configuration in Apache (e.g. `sudo a2enconf www.gripnik.com`)
     sudo service apache2 restart
 
 (Old Method) `sudo nano /etc/apache2/sites-available/000-default.conf` uncomment `ServerName` and replace default with top level domain name
+
+###First Steps
+
+disable bots from crawling server
+
+    sudo nano /var/www/html/robots.txt
+
+add following line and save
+
+    User-agent: * Disallow: /
 
 ###Instal PHP
 
