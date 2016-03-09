@@ -58,6 +58,10 @@ exit MariaDB shell
 
     \q
 
+to change a user's password from standard linux shell
+
+    sudo mysqladmin -u 'gabriel' -p 'old-password' password 'new-password'
+
 ---
 
 ##Install SQLite
