@@ -1,5 +1,6 @@
 #Web Servers
 - [Apache](#install-apache)
+    - [PHP](#install-php)
 - [Nginx](#install-nginx)
 
 ---
@@ -28,7 +29,7 @@ load new configuration in Apache (e.g. `sudo a2enconf www.gripnik.com`)
 
 (Old Method) `sudo nano /etc/apache2/sites-available/000-default.conf` uncomment `ServerName` and replace default with top level domain name
 
-###Instal PHP (optional)
+###Instal PHP
 
 install [PHP](http://php.net/) (php5)
 
