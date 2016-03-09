@@ -1,8 +1,16 @@
 #Installing Shells
 
+- [bash](./Shells#bash)
 - [fish](./Shells#install-fish)
 
 ---
+
+##Bash
+
+exit a non-responsive shell
+
+`^C` (Ctrl+C) or `^D` (Ctrl+D)
+
 
 ##Install fish
 
