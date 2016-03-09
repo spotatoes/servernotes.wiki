@@ -189,6 +189,11 @@ OR (using globbing - only for `bash`??)
     sudo chgrp www-data /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
     sudo chmod g+w /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
 
+??? investigate combining these two commands with the two above
+
+    sudo chgrp www-data /var/www/html/freshrss/data/
+    sudo chmod g+w /var/www/html/freshrss/data/
+
 move installation to `/usr/share`
 
     sudo mv /var/www/html/freshrss /usr/share/freshrss
