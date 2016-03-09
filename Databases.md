@@ -50,6 +50,14 @@ install MariaDB package
 
     sudo apt-get install mariadb-server
 
+login to MariaDB shell (as `root` user and prompt for password)
+
+    sudo mysql -u root -p
+
+exit MariaDB shell
+
+    \q
+
 ---
 
 ##Install SQLite
