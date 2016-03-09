@@ -155,51 +155,53 @@ navigate to web root
 
 download latest version from Github
 
-    wget https://github.com/FreshRSS/FreshRSS/archive/master.zip
+    sudo wget https://github.com/FreshRSS/FreshRSS/archive/master.zip
 
 extract Freshrss using `unzip`
 
-    unzip master.zip
+    sudo unzip master.zip
 
 rename extracted directory `FreshRSS-master` using `mv`
 
-    mv FreshRSS-master freshrss
+    sudo mv FreshRSS-master freshrss
 
 delete downloaded archive
 
-    rm master.zip
+    sudo rm master.zip
 
 ensure relevant directories are writeable by Freshrss
 
-    chgrp www-data /var/www/html/freshrss/data/cache
-    chmod g+w /var/www/html/freshrss/data/cache
-    chgrp www-data /var/www/html/freshrss/data/users
-    chmod g+w /var/www/html/freshrss/data/users
-    chgrp www-data /var/www/html/freshrss/data/favicons
-    chmod g+w /var/www/html/freshrss/data/favicons
-    chgrp www-data /var/www/html/freshrss/data/persona
-    chmod g+w /var/www/html/freshrss/data/persona
-    chgrp www-data /var/www/html/freshrss/data
-    chmod g+w /var/www/html/freshrss/data
-    chgrp www-data /var/www/html/freshrss/data/tokens
-    chmod g+w /var/www/html/freshrss/data/tokens
+    sudo chgrp www-data /var/www/html/freshrss/data/cache
+    sudo chmod g+w /var/www/html/freshrss/data/cache
+    sudo chgrp www-data /var/www/html/freshrss/data/users
+    sudo chmod g+w /var/www/html/freshrss/data/users
+    sudo chgrp www-data /var/www/html/freshrss/data/favicons
+    sudo chmod g+w /var/www/html/freshrss/data/favicons
+    sudo chgrp www-data /var/www/html/freshrss/data/persona
+    sudo chmod g+w /var/www/html/freshrss/data/persona
+    sudo chgrp www-data /var/www/html/freshrss/data
+    sudo chmod g+w /var/www/html/freshrss/data
+    sudo chgrp www-data /var/www/html/freshrss/data/tokens
+    sudo chmod g+w /var/www/html/freshrss/data/tokens
 
 OR (using globbing - only for `bash`??)
 
-    chgrp www-data /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
-    chmod g+w /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
+    sudo chgrp www-data /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
+    sudo chmod g+w /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
 
 move installation to `/usr/share`
 
-    mv /var/www/html/freshrss /usr/share/freshrss
+    sudo mv /var/www/html/freshrss /usr/share/freshrss
 
 symlink only the required folder `/p` to the web root
 
-    ln -s /usr/share/freshrss/p /var/www/html/freshrss/
+    sudo ln -s /usr/share/freshrss/p /var/www/html/freshrss
 
 schedule updates using `cron`, open `cron` as user `www-data`
 
-    crontab -u www-data -e
+    sudo crontab -u www-data -e
+
+(you may have to choose from a selection of text editors - `nano` is easiest)
 
 add following line and save
 
