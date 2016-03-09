@@ -39,9 +39,9 @@ disable `sudo` timeout, so only have to provide password once per session
 
     sudo visudo
 
-add string below to end of final `Defaults` line and save
+append string below to end of final `Defaults` line and save
 
-    ,timestamp_timeout=X
+    ,timestamp_timeout=-1
 
 <https://help.ubuntu.com/community/RootSudoTimeout>
 
