@@ -6,7 +6,7 @@
 - [Install Basics](./Install-Basics)
 - [Web Servers](./Web-Servers)
     - [Apache](./Web-Servers#install-apache)
-        - [PHP](./Web-Servers##install-php)
+        - [PHP](./Web-Servers#install-php)
     - [Nginx](./Web-Servers#install-nginx)
 - [Databases](./Databases)
     - [MySQL](./Databases#install-mysql)
