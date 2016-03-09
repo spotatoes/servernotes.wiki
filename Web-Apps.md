@@ -143,7 +143,10 @@ navigate to appropriate port in browser
 
 install `php5` module dependencies
 
-   sudo apt-get install php5-curl php5-gmp php5-sqlite php5-mysql
+(already installed with php5 earlier) `sudo apt-get install php5-curl`
+   sudo apt-get install php5-gmp
+   sudo apt-get install php5-sqlite
+   sudo apt-get install php5-mysql
 
 navigate to web root
 
