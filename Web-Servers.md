@@ -74,7 +74,7 @@ this is the official method, however it does not work <https://getcomposer.org/d
     sudo php composer-setup.php
     sudo php -r "unlink('composer-setup.php');"
 
-this works (installing system wide)
+this works, but not as secure as above (installing system wide)
 
     sudo curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 
