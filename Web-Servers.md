@@ -10,7 +10,7 @@
 
 enable rewrite module
 
-    a2enmod rewrite
+    sudo a2enmod rewrite
     sudo service apache2 restart
 
 set `ServerName` in config
