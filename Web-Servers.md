@@ -21,6 +21,11 @@ add following line to the new blank .conf file and save (e.g. `ServerName www.gr
 
     ServerName fqdn
 
+load new configuration in Apache (e.g. `sudo a2enconf www.gripnik.com`)
+
+    sudo a2enconf fqdn
+    sudo service apache2 restart
+
 (Old Method) `sudo nano /etc/apache2/sites-available/000-default.conf` uncomment `ServerName` and replace default with top level domain name
 
 ###Instal PHP (optional)
