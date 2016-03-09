@@ -62,7 +62,7 @@ exit MariaDB shell
 
 ##Install SQLite
 
-SQLite 3 should already be installed, first check with
+SQLite 3 should already be installed (not in ubuntu minimal), first check with
 
     sqlite3
 
