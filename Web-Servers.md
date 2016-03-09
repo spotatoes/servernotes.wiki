@@ -2,6 +2,7 @@
 - [Apache](#install-apache)
     - [First Steps](#first-steps)
     - [PHP](#install-php)
+    - [Composer](#install-composer)
 - [Nginx](#install-nginx)
 
 ---
@@ -64,7 +65,7 @@ reload Apache
 
     service apache2 reload
 
-##Install Composer
+###Install Composer
 
 check the latest download script or use
 
