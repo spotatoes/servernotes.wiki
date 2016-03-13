@@ -41,3 +41,25 @@ this is the official method, however it does not work <https://getcomposer.org/d
 this works, but not as secure as above (installing system wide)
 
     sudo curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
+
+##Install Python
+
+Python 3 should already be installed on Ubuntu 14.04 or above
+
+###install pip
+
+download installer
+
+    wget https://bootstrap.pypa.io/get-pip.py
+
+run pip installer
+
+    python3 get-pip.py
+
+###stop python script while running
+
+    Ctrl+C
+
+###virtual environments
+
+<https://packaging.python.org/en/latest/installing/#creating-and-using-virtual-environments>
