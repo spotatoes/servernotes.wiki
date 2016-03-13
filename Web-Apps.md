@@ -5,6 +5,7 @@
 - [Baikal](./Web-Apps#install-baikal)
 - [CherryMusic](./Web-Apps#install-cherrymusic)
 - [FreshRSS](./Web-Apps#install-freshrss)
+- [Full-Text RSS](./Web-Apps#install-full-text-rss)
 - [Grav](./Web-Apps#install-grav)
 - [Wallabag](./Web-Apps#install-wallabag)
 - [Unmark](./Web-Apps#install-unmark)
@@ -215,6 +216,38 @@ schedule updates using `cron`, open `cron` as user `www-data`
 add following line and save
 
     20 * * * * php /var/www/html/freshrss/app/actualize_script.php > /tmp/FreshRSS.log 2>&1
+
+---
+
+##Install Full-Text RSS
+
+copy current version to web root
+
+    cd /var/www/html
+    sudo mv full-text-rss-3.6 full-text-rss
+
+update to latest version of website configurations
+
+    cd full-text-rss
+    sudo wget https://codeload.github.com/fivefilters/ftr-site-config/zip/master
+    sudo unzip master
+    sudo rm master
+    sudo mv ftr-site-config-master standard
+    sudo mv standard /site_config/
+
+create custom configuration
+
+
+    sudo cp config.php custom_config.php
+    sudo nano custom_config.php
+
+restrict display of native ads
+
+`^W` `native ads`
+
+find relevant section and edit `username` and `password` variables
+
+`^W` `RESTRICT ACCESS`
 
 ---
 
