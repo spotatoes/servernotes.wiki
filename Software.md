@@ -2,7 +2,6 @@
 
 - [Let's Encrypt](./Software#install-lets-encrypt)
 - [Node.js](./Software#install-nodejs)
-- [Python](./Software#install-python)
 
 ---
 
@@ -48,25 +47,3 @@ install build tools (for compiling and installing native add-ons from npm)
     sudo apt-get install -y build-essential
 
 _instructions for installing npm???_
-
----
-
-##Install Python
-
-###install pip
-
-download installer
-
-    wget https://bootstrap.pypa.io/get-pip.py
-
-run pip installer
-
-    python3 get-pip.py
-
-###stop python script while running
-
-    Ctrl+C
-
-###virtual environments
-
-<https://packaging.python.org/en/latest/installing/#creating-and-using-virtual-environments>
