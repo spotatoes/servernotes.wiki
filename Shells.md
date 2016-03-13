@@ -2,6 +2,7 @@
 
 - [bash](./Shells#bash)
 - [fish](./Shells#install-fish)
+    - [fisherman](./Shells#install-fisherman)
 
 ---
 
@@ -47,7 +48,7 @@ if locale errors are shown
     sudo locale-gen en_US en_US.UTF-8
     sudo dpkg-reconfigure locales
 
-install fisherman
+###install fisherman
 
 install dependencies
 
