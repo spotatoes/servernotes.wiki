@@ -8,12 +8,12 @@
 
 ##Working with packages
 
-    apt-get update
-    apt-get upgrade
-    apt-get dist-upgrade
-    apt-get autoremove
-    apt-get remove packagename
-    apt-get purge packagename
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo apt-get dist-upgrade
+    sudo apt-get autoremove
+    sudo apt-get remove packagename
+    sudo apt-get purge packagename
 
 ---
 
@@ -55,8 +55,8 @@ remove directory `/var/www/freshrss` and all contents (i.e. recursively)
 
 copy directory and all contents (i.e. recursively)
 
-    cp -a fullpathoforigin fullpathordestination
+    sudo cp -a fullpathoforigin fullpathordestination
 
 symlink file
 
-    ln -s "fullpathoforigin" "fullpathofdestination"
+    sudo ln -s "fullpathoforigin" "fullpathofdestination"
