@@ -232,8 +232,9 @@ update to latest version of website configurations
     sudo wget https://codeload.github.com/fivefilters/ftr-site-config/zip/master
     sudo unzip master
     sudo rm master
-    sudo mv ftr-site-config-master standard
-    sudo mv standard /site_config/
+[    sudo mv ftr-site-config-master standard    ]
+[    sudo mv -f standard site_config/    ]
+    sudo rsync -aI ftr-site-config-master/ /site_config/standard/
 
 create custom configuration
 
