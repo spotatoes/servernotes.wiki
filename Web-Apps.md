@@ -234,10 +234,11 @@ update to latest version of website configurations
     sudo rm master
 [    sudo mv ftr-site-config-master standard    ]
 [    sudo mv -f standard site_config/    ]
-    sudo rsync -aI ftr-site-config-master/ /site_config/standard/
+    sudo rsync -avhR --dry-run /var/www/html/full-text-rss/ftr-site-config-master/ /var/www/html/full-text-rss/site_config/standard/
+
+    sudo rsync -Ravh ftr-site-config-master/*.* site_config/standard/
 
 create custom configuration
-
 
     sudo cp config.php custom_config.php
     sudo nano custom_config.php
