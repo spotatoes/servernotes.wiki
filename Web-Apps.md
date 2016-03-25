@@ -174,22 +174,7 @@ delete downloaded archive
 
     sudo rm master.zip
 
-ensure relevant directories are writeable by Freshrss
-
-    sudo chgrp www-data /var/www/html/freshrss/data/cache
-    sudo chmod g+w /var/www/html/freshrss/data/cache
-    sudo chgrp www-data /var/www/html/freshrss/data/users
-    sudo chmod g+w /var/www/html/freshrss/data/users
-    sudo chgrp www-data /var/www/html/freshrss/data/favicons
-    sudo chmod g+w /var/www/html/freshrss/data/favicons
-    sudo chgrp www-data /var/www/html/freshrss/data/persona
-    sudo chmod g+w /var/www/html/freshrss/data/persona
-    sudo chgrp www-data /var/www/html/freshrss/data
-    sudo chmod g+w /var/www/html/freshrss/data
-    sudo chgrp www-data /var/www/html/freshrss/data/tokens
-    sudo chmod g+w /var/www/html/freshrss/data/tokens
-
-OR (using globbing - only for `bash`??)
+fix permissions using globbing (only for `bash`?)
 
     sudo chgrp www-data /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
     sudo chmod g+w /var/www/html/freshrss/data/{cache,users,favicons,persona,tokens}
@@ -207,7 +192,7 @@ symlink only the required folder `/p` to the web root
 
     sudo ln -s /usr/share/freshrss/p /var/www/html/freshrss
 
-schedule updates using `cron`, open `cron` as user `www-data`
+schedule updates using `cron`, open `cron` (as user `www-data` for security)
 
     sudo crontab -u www-data -e
 
@@ -215,7 +200,7 @@ schedule updates using `cron`, open `cron` as user `www-data`
 
 add following line and save
 
-    20 * * * * php /var/www/html/freshrss/app/actualize_script.php > /tmp/FreshRSS.log 2>&1
+    20 * * * * php /usr/share/freshrss/app/actualize_script.php > /tmp/FreshRSS.log 2>&1
 
 ---
 
