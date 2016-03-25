@@ -234,7 +234,7 @@ schedule updates to site patterns using `cron`, open `cron` (as user `www-data` 
 
 (you may have to choose from a selection of text editors - `nano` is easiest)
 
-add following line and save (runs at 3am every second day)
+add following line and save (runs at 3am every second day) ! THIS RUNS A LOCAL CRONJOB, MIGHT NEED TO RUN EXTERNALLY WITH KEY (details at `/full-text-rss/admin/update.php`)
 
     0 3 */2 * * php /var/www/html/full-text-rss/admin/update.php > /tmp/fulltextrss-sitepatternupdate.log 2>&1
 
