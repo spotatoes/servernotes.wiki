@@ -198,7 +198,7 @@ schedule updates using `cron`, open `cron` (as user `www-data` for security)
 
 (you may have to choose from a selection of text editors - `nano` is easiest)
 
-add following line and save
+add following line and save (runs at 20 minutes past every hour)
 
     20 * * * * php /usr/share/freshrss/app/actualize_script.php > /tmp/FreshRSS.log 2>&1
 
@@ -222,6 +222,21 @@ update to latest version of website configurations
     sudo rsync -avhR --dry-run /var/www/html/full-text-rss/ftr-site-config-master/ /var/www/html/full-text-rss/site_config/standard/
 
     sudo rsync -Ravh ftr-site-config-master/*.* site_config/standard/
+
+allow full-text-rss to update site patterns via its internal php system, by making `site_config` folder writeable
+
+    sudo chgrp www-data /var/www/html/full-text-rss/site_config
+    sudo chmod g+w /var/www/html/full-text-rss/site_config
+
+schedule updates to site patterns using `cron`, open `cron` (as user `www-data` for security)
+
+    sudo crontab -u www-data -e
+
+(you may have to choose from a selection of text editors - `nano` is easiest)
+
+add following line and save (runs at 3am every second day)
+
+    0 3 */2 * * php /var/www/html/full-text-rss/admin/update.php > /tmp/fulltextrss-sitepatternupdate.log 2>&1
 
 create custom configuration
 
