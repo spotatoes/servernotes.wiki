@@ -1,11 +1,53 @@
-#Installing Software
+# Installing Software
 
+- [Jekyll](./Software#jekyll)
 - [Let's Encrypt](./Software#install-lets-encrypt)
 - [Node.js](./Software#install-nodejs)
 
 ---
 
-##Install Let's Encrypt
+## Install Jekyll
+
+install `ruby` and `ruby-dev` using Brightbox `ppa` - check for newest version
+
+    sudo apt-add-repository ppa:brightbox/ruby-ng
+    sudo apt-get update
+    sudo apt-get install ruby2.3
+    sudo apt-get install ruby2.3-dev
+
+install `make` - not necessary on new versions of Ubuntu
+
+    sudo apt-get install make
+
+install RubyGems - check for newest version [here](https://rubygems.org/pages/download)
+
+    sudo wget https://rubygems.org/rubygems/rubygems-2.6.6.zip
+    sudo unzip rubygems-2.6.6.zip
+    cd rubygems-2.6.6
+    sudo ruby setup.rb
+
+update gems
+
+    sudo gem update
+    sudo gem clean
+
+install `bundler`
+
+    sudo gem install bundler
+
+install libffi - for Ubuntu 15 and above at least
+
+    sudo apt-get install ruby-ffi
+
+install Jekyll
+
+    sudo gem install jekyll
+
+use Jekyll - docs at [jekyllrb.com](https://jekyllrb.com/)
+
+---
+
+## Install Let's Encrypt
 
 install pyopenssl with pip _(don't know why)_
 
@@ -31,7 +73,7 @@ ensure all domains in `/etc/letsencrypt/gabrielcli.ini` have an Apache VirtualHo
 
 ---
 
-##Install Node.js
+## Install Node.js
 
 install Node.js 5 using bash script
 
