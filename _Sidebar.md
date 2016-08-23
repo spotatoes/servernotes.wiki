@@ -25,6 +25,7 @@
     - [Wallabag](./Web-Apps#install-wallabag)
     - [Unmark](./Web-Apps#install-unmark)
 - [Software](./Software)
+    - [Jekyll](./Software#jekyll)
     - [Let's Encrypt](./Software#install-lets-encrypt)
     - [Node.js](./Software#install-nodejs)
 - [Shells](./Shells)
