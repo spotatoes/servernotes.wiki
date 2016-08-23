@@ -8,7 +8,7 @@
 
 ## Install Jekyll
 
-install `ruby` and `ruby-dev` using Brightbox `ppa` - check for newest version
+install `ruby` and `ruby-dev` using Brightbox `ppa` - check for newest version [here](https://www.brightbox.com/docs/ruby/ubuntu/)
 
     sudo apt-add-repository ppa:brightbox/ruby-ng
     sudo apt-get update
