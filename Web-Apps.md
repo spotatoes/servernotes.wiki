@@ -387,6 +387,36 @@ install dependencies with `composer`
 
     sudo SYMFONY_ENV=prod composer install --no-dev -o --prefer-dist
 
+supply database details
+
+database_driver: `pdo_sqlite`
+database_host: `localhost`
+database_port: ` `
+database_name: `wallabag`
+database_user: `wallabaguser`
+database_password: `wallabagpassword`
+database_path: ` `
+database_table_prefix: ` `
+mailer_transport: ` `
+mailer_host: `localhost`
+mailer_user: ` `
+mailer_password: ` `
+locale: `en`
+secret: `fdcbe883cb176ba78220bec00f5f2b26`
+twofactor_auth: `false`
+twofactor_sender: ` `
+fosuser_confirmation: `true`
+from_email: `wallabag@example.com`
+
+make `.../var/www/html/wallabag/var/cache/prod/annotations` writable !! not like this
+
+    sudo chgrp www-data ./
+    sudo chmod -R g+w ./var/cache/prod/annotations/
+
+    sudo chgrp php ./var/cache/prod/annotations/
+
+finish installation
+
     php bin/console wallabag:install --env=prod
 
 ---
