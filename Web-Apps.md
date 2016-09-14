@@ -359,6 +359,36 @@ create database called `databasename` as root MySQL user
 
 navigate to wallabag installation via browser to finish installation
 
+VERSION 2
+
+Assuming `composer` is installed, navigate to web root directory
+
+cd /var/www/html
+
+download Wallabag with Git
+
+git clone https://github.com/wallabag/wallabag.git
+
+navigate to installation directory
+
+    cd wallabag
+
+download latest version with a Git `checkout`
+
+    git checkout 2.0.8
+
+possibly ignore the first of these !! check
+
+    sudo apt-get install php5-intl
+
+    sudo apt-get install php5-gd && sudo service apache2 restart
+
+install dependencies with `composer`
+
+    sudo SYMFONY_ENV=prod composer install --no-dev -o --prefer-dist
+
+    php bin/console wallabag:install --env=prod
+
 ---
 
 ##Install Unmark
