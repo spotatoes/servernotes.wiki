@@ -7,6 +7,7 @@
 - [FreshRSS](./Web-Apps#install-freshrss)
 - [Full-Text RSS](./Web-Apps#install-full-text-rss)
 - [Grav](./Web-Apps#install-grav)
+- [Shaarli](./Web-Apps#install-shaarli)
 - [Wallabag](./Web-Apps#install-wallabag)
 - [Unmark](./Web-Apps#install-unmark)
 
@@ -277,6 +278,41 @@ substitute user with appropriate user from NFS
 change group owner of grav installation directory to `web`
 
     chgrp -R web gravinstalldirectory
+
+---
+
+##Install Shaarli
+
+navigate to web root directory
+
+    cd /var/www/html
+
+download latest version - 2 options:
+
+    wget $(curl -s https://api.github.com/repos/shaarli/Shaarli/releases/latest | grep 'browser_' | cut -d\" -f4)
+
+or... visit https://github.com/shaarli/Shaarli/releases/latest to find URL, then use it e.g.:
+
+    wget https://github.com/shaarli/Shaarli/archive/v0.7.0.zip
+
+extract Shaarli with unzip
+
+    unzip v0.7.0.zip
+
+rename the extracted directory with `mv`
+
+e.g. `mv v0.7.0.zip shaarli`
+
+navigate to installation directory
+
+    cd shaarli
+
+let web server write to required directories !! need to check
+
+    sudo chgrp www-data ./{data,cache,pagecache,tmp}/
+    sudo chmod -R g+w ./{data,cache,pagecache,tmp}/
+
+navigate to shaarli installation via browser to finish installation
 
 ---
 
