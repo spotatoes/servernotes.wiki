@@ -5,7 +5,9 @@
 - save public and private keys locally by clicking `Save public key` and `Save private key`
 
 ##Save private key locally
-add private key to entry in KeePass as Attachment
+- ensure [KeeAgent](http://lechnology.com/software/keeagent/) plugin is installed
+- embed private key in KeePass entry as a `File attachment`
+- open the KeeAgent tab and tick the `Allow KeeAgent to use this entry` box, ensuring the right attachment is selected
 
 ##Save public key to server
 first make directory `.shh` in `/home/user`
