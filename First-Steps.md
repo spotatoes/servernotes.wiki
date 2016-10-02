@@ -27,9 +27,10 @@ add a user called `gabriel`
 
     adduser gabriel
 
-not sure about this `adduser gabriel www-data`
+{ not sure about this `adduser gabriel www-data`
 
     useradd -g www-data gabriel
+}
 
 add user `gabriel` to group `sudo`
 
