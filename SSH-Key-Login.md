@@ -2,7 +2,7 @@
 ##Generate keys
 - run `puttygen.exe` with parameters `SSH-2 RSA` and `2048 bits`
 - generate a Key passhphrase using KeePass and enter it in (??? use existing user's password???) puttygen
-- save public and private keys locally
+- save public and private keys locally by clicking `Save public key` and `Save private key`
 
 ##Save private key locally
 add private key to entry in KeePass as Attachment
