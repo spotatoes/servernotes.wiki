@@ -12,8 +12,10 @@
 ##Save public key to server
 first make directory `.shh` in `/home/user`
 
-    cd /home/gabriel/.ssh`
-    sudo nano authorized_keys`
+    cd /home/gabriel/
+    mkdir .ssh
+    cd .ssh
+    sudo nano authorized_keys
 
 paste the Public key as long text string into `nano` and save
 
