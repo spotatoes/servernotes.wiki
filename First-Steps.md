@@ -50,6 +50,10 @@ append string below to end of final `Defaults` line and save
 
 ##Working with directories
 
+create directory
+
+    mkdir dirname
+
 remove directory `/var/www/freshrss` and all contents (i.e. recursively)
 
     sudo rm -rf /var/www/freshrss
