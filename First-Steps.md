@@ -19,7 +19,7 @@
 
 ##Working with users
 
-install `sudo` to allow noral users to use root commands
+install `sudo` to allow normal users to use root commands
 
     apt-get install sudo
 
