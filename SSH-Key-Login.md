@@ -22,7 +22,7 @@ paste the Public key as long text string into `nano` and save
 ##Secure .ssh directory
 ensure all files are not group or world writeable
 
-    chmod go-w $HOME $HOME/.ssh $HOME/.ssh/authorized_keys`
+    chmod go-w $HOME $HOME/.ssh $HOME/.ssh/authorized_keys
 
 ##Update SSH config
 open config file
