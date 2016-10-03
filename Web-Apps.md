@@ -289,11 +289,11 @@ navigate to web root directory
 
 download latest version - 2 options:
 
-    wget $(curl -s https://api.github.com/repos/shaarli/Shaarli/releases/latest | grep 'browser_' | cut -d\" -f4)
+    sudo wget $(curl -s https://api.github.com/repos/shaarli/Shaarli/releases/latest | grep 'browser_' | cut -d\" -f4)
 
 or... visit https://github.com/shaarli/Shaarli/releases/latest to find URL, then use it e.g.:
 
-    wget https://github.com/shaarli/Shaarli/archive/v0.7.0.zip
+    sudo wget https://github.com/shaarli/Shaarli/archive/v0.7.0.zip
 
 extract Shaarli with unzip
 
