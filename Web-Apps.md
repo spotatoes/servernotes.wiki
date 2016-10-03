@@ -301,7 +301,7 @@ extract Shaarli with unzip
 
 rename the extracted directory with `mv`
 
-e.g. `mv v0.7.0.zip shaarli`
+e.g. `mv v0.7.0 shaarli`
 
 navigate to installation directory
 
