@@ -39,3 +39,7 @@ change following values
 ##reload ssh
 
     sudo /etc/init.d/ssh reload
+
+Ubuntu 16:
+
+    sudo systemctl reload ssh
