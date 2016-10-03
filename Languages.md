@@ -4,8 +4,13 @@
 - [Python](#install-python)
 
 ---
+##Install PHP 7
 
-##Instal PHP 5
+PHP 7 is now the default version in Ubuntu 16.04
+
+    sudo apt-get install php
+
+##Install PHP 5
 
 install [PHP](http://php.net/) (php5)
 
