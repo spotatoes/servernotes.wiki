@@ -10,7 +10,7 @@
 - open the KeeAgent tab and tick the `Allow KeeAgent to use this entry` box, ensuring the right attachment is selected
 
 ##Save public key to server
-first make directory `.shh` in `/home/user`
+first make directory `.shh` in `/home/user` - make sure to log in with `gabriel` not `root` and see http://unix.stackexchange.com/questions/36540/why-am-i-still-getting-a-password-prompt-with-ssh-with-public-key-authentication#36687
 
     cd /home/gabriel/
     mkdir .ssh
