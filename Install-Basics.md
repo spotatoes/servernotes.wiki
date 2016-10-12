@@ -32,7 +32,7 @@ install software-properties-common to use any `ppa` on `ubuntu-minimal`
 
 ```
     sudo apt-get install dialog nano unzip curl cron git software-properties-common
----
+```
 
 ##Not important/required?
 
