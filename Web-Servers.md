@@ -15,17 +15,17 @@ enable rewrite module
     sudo a2enmod rewrite
     sudo service apache2 restart
 
-set `ServerName` in config, where `fqdn` in your fully qualified domain name (e.g. `www.gripnik.com.conf`)
+set `ServerName` in config
 
-    sudo nano /etc/apache2/conf-available/fqdn.conf
+    sudo nano /etc/apache2/conf-available/www.example.com.conf
 
-add following line to the new blank .conf file and save (e.g. `ServerName www.gripnik.com`)
+add following line to the new blank `www.exmple.com.conf` file and save
 
-    ServerName fqdn
+    ServerName www.example.com
 
-load new configuration in Apache (e.g. `sudo a2enconf www.gripnik.com`)
+load new configuration in Apache
 
-    sudo a2enconf fqdn
+    sudo a2enconf www.example.com
     sudo service apache2 restart
 
 (Old Method) `sudo nano /etc/apache2/sites-available/000-default.conf` uncomment `ServerName` and replace default with top level domain name
