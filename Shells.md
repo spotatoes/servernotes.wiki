@@ -7,9 +7,9 @@
 ---
 
 ##Bash
-turn on default terminal colours for user from their 'home' directory
+turn on default terminal colours for user from their `home` directory
 
-open '.bashrc' and uncomment '#force_color_prompt=yes'
+open `.bashrc` and uncomment `#force_color_prompt=yes`
 
 exit a non-responsive shell
 
