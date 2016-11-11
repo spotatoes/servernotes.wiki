@@ -1,4 +1,4 @@
-#Installing Shells
+#Working with shells
 
 - [bash](./Shells#bash)
 - [fish](./Shells#install-fish)
@@ -7,6 +7,9 @@
 ---
 
 ##Bash
+turn on default terminal colours for user from their 'home' directory
+
+open '.bashrc' and uncomment '#force_color_prompt=yes'
 
 exit a non-responsive shell
 
