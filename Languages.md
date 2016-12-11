@@ -4,9 +4,9 @@
 - [Python](#install-python)
 
 ---
-##Install PHP 7
+##Install PHP
 
-PHP 7 is now the default version in Ubuntu 16.04
+[PHP](http://php.net/) 7 is now the default version in Ubuntu 16.04
 
     sudo apt-get install php
 
@@ -14,13 +14,16 @@ PHP 7 is now the default version in Ubuntu 16.04
 
     sudo apt-get install php7.0 libapache2-mod-php7.0
 
-PHP 7 extensions typically follow the naming scheme of `php7.0-extension`
-
-##Install PHP 5
-
-install [PHP](http://php.net/) (php5)
+to install [PHP](http://php.net/) 5 on older versions
 
     sudo apt-get install php5
+
+##Install extensions
+
+different versions of PHP require corresponing extension versions
+
+- PHP7 - `php7.0-extension`
+- PHP5 - `php5-extension`
 
 (already installed if apache is installed first `sudo apt-get install libapache2-mod-php5`)
 
