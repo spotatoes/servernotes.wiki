@@ -1,5 +1,6 @@
 #Languages
 - [PHP](#install-php)
+    - [Extensions](#install-extensions)
     - [Composer](#install-composer)
 - [Python](#install-python)
 
@@ -18,7 +19,7 @@ to install [PHP](http://php.net/) 5 on older versions
 
     sudo apt-get install php5
 
-##Install extensions
+###Install extensions
 
 different versions of PHP require corresponing extension versions
 
