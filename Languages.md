@@ -14,6 +14,8 @@ PHP 7 is now the default version in Ubuntu 16.04
 
     sudo apt-get install php7.0 libapache2-mod-php7.0
 
+PHP 7 extensions typically follow the naming scheme of `php7.0-extension`
+
 ##Install PHP 5
 
 install [PHP](http://php.net/) (php5)
