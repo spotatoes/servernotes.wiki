@@ -3,6 +3,7 @@
 - [Working with packages](./First-Steps#working-with-packages)
 - [Working with users](./First-Steps#working-with-users)
 - [Working with directories](./First-Steps#working-with-directories)
+- [Working with OS](./First-Steps#working-with-OS)
 
 ---
 
@@ -65,3 +66,11 @@ copy directory and all contents (i.e. recursively)
 symlink file
 
     sudo ln -s "fullpathoforigin" "fullpathofdestination"
+
+---
+
+#Working with OS
+
+check version of Ubuntu
+
+    lsb_release -a
