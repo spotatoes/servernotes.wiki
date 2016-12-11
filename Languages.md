@@ -19,6 +19,16 @@ to install [PHP](http://php.net/) 5 on older versions
 
     sudo apt-get install php5
 
+test by creating a new file called `info.php` in the web root
+
+    sudo nano /var/www/html/info.php
+
+```php
+<?php
+    phpinfo( );
+?>
+```
+
 ###Install extensions
 
 different versions of PHP require corresponing extension versions
