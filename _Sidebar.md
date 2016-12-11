@@ -14,6 +14,7 @@
     - [SQLite](./Databases#install-sqlite)
 - [Languages](./Languages)
     - [PHP](./Languages#install-php)
+        - [extensions](./Languages#install-extensions)
         - [Composer](./Languages#install-composer)
     - [Python](./Languages#install-python)
 - [Web Apps](./Web-Apps)
