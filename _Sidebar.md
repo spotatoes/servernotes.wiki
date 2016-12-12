@@ -2,6 +2,7 @@
     - [packages](./First-Steps#working-with-packages)
     - [users](./First-Steps#working-with-users)
     - [directories](./First-Steps#working-with-directories)
+    - [databases](./First-Steps#working-with-databases)
     - [OS](./First-Steps#working-with-OS)
 - [SSH Key Login](./SSH-Key-Login)
 - [Install Basics](./Install-Basics)
