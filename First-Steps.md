@@ -80,9 +80,17 @@ list all databases
 
     SHOW DATABASES;
 
+work on `everything` database
+
+    USE everything;
+
 delete `stuff` table from database
 
     DROP TABLE stuff;
+
+exit MySQL
+
+    exit
 
 ---
 
