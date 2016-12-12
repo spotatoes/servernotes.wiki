@@ -3,7 +3,7 @@
 - [Working with packages](./First-Steps#working-with-packages)
 - [Working with users](./First-Steps#working-with-users)
 - [Working with directories](./First-Steps#working-with-directories)
-- [Working with OS](./First-Steps#working-with-databases)
+- [Working with databases](./First-Steps#working-with-databases)
 - [Working with OS](./First-Steps#working-with-OS)
 
 ---
