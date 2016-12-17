@@ -18,13 +18,14 @@ exit a non-responsive shell
 
 ##Install fish
 
-allow for installing ppa if using ubuntu-minimal
+allow for installing via `ppa` if using `ubuntu-minimal`
 
     sudo apt-get install python-software-properties
 
-add `nightly` repository for fish
+add `nightly` or `stable` repository for fish
 
     sudo add-apt-repository ppa:fish-shell/nightly-master
+    sudo add-apt-repository ppa:fish-shell/release-2
 
 update local repository list
 
