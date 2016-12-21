@@ -28,6 +28,12 @@ install software-properties-common to use any `ppa` on `ubuntu-minimal`
 
     sudo apt-get install software-properties-common
 
+install `micro` to `/etc/micro` on a 64bit OS !!not working
+
+    sudo wget https://gist.githubusercontent.com/zyedidia/d4acfcc6acf2d0d75e79004fa5feaf24/raw/a43e603e62205e1074775d756ef98c3fc77f6f8d/install_micro.sh
+    sudo bash install_micro.sh linux64 /etc/micro
+    sudo rm install_micro.sh
+
 ####tldr;
 
 ```
