@@ -7,6 +7,7 @@
 - [FreshRSS](./Web-Apps#install-freshrss)
 - [Full-Text RSS](./Web-Apps#install-full-text-rss)
 - [Grav](./Web-Apps#install-grav)
+- [Lychee](./Web-Apps#install-lychee)
 - [Shaarli](./Web-Apps#install-shaarli)
 - [Wallabag](./Web-Apps#install-wallabag)
 - [Unmark](./Web-Apps#install-unmark)
@@ -278,6 +279,12 @@ substitute user with appropriate user from NFS
 change group owner of grav installation directory to `web`
 
     chgrp -R web gravinstalldirectory
+
+---
+
+##Install Lychee
+
+
 
 ---
 
