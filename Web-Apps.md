@@ -8,6 +8,7 @@
 - [Full-Text RSS](./Web-Apps#install-full-text-rss)
 - [Grav](./Web-Apps#install-grav)
 - [Lychee](./Web-Apps#install-lychee)
+- [Piwik](./Web-Apps#install-piwik)
 - [Shaarli](./Web-Apps#install-shaarli)
 - [Wallabag](./Web-Apps#install-wallabag)
 - [Unmark](./Web-Apps#install-unmark)
