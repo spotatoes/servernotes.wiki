@@ -285,6 +285,20 @@ change group owner of grav installation directory to `web`
 
 ##Install Lychee
 
+---
+
+##Install Piwik
+
+    cd /var/www
+    sudo wget http://builds.piwik.org/latest.zip
+    sudo unzip latest.zip
+    sudo rm latest.zip
+    sudo rm How\ to\ install\ Piwik.html
+    cd piwik
+    c composer.phar install
+    sudo curl -sS https://getcomposer.org/installer | sudo php composer.phar install
+    
+
 
 
 ---
