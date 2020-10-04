@@ -97,6 +97,11 @@ install Node.js 5 using bash script
     curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
     sudo apt-get install -y nodejs
 
+This is possible no longer relevant, but found a reference to installing a PPA:
+```
+sudo add-apt-repository ppa:chris-lea/node.js
+```
+
 install npm - Node.js package manager
 
     sudo apt-get install npm
