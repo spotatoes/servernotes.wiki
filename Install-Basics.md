@@ -1,4 +1,4 @@
-##Install Basics
+## Install Basics
 
 install [dialog](http://invisible-island.net/dialog/dialog.html) - an alternative to `whiptail`
 
@@ -34,13 +34,13 @@ install `micro` to `/etc/micro` on a 64bit OS !!not working
     sudo bash install_micro.sh linux64 /etc/micro
     sudo rm install_micro.sh
 
-####tldr;
+#### tldr;
 
 ```
 sudo apt-get install -y dialog nano unzip curl cron git software-properties-common
 ```
 
-##Not important/required?
+## Not important/required?
 
 apt-utils - already included in `ubuntu-minimal`?
 
@@ -56,7 +56,7 @@ add missing public keys - *not sure why*
 
 ---
 
-##Reference
+## Reference
 
 list of packages included in `ubuntu-minimal`
 
