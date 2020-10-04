@@ -1,4 +1,4 @@
-#Install Web Apps
+# Install Web Apps
 
 - [Adminer](./Web-Apps#install-adminer)
 - [Ajenti](./Web-Apps#install-ajenti)
@@ -15,7 +15,7 @@
 
 ---
 
-##Install Adminer
+## Install Adminer
 
 navigate to web root
 
@@ -37,7 +37,7 @@ navigate to appropriate adminer url in browser
 
 ---
 
-##Install Ajenti
+## Install Ajenti
 
 add Ajenti repository key to Ubuntu (bash only command)
 
@@ -71,7 +71,7 @@ username is `root` & password is `admin`
 
 ---
 
-##Install Baikal
+## Install Baikal
 
 delete and recreate the empty file called `ENABLE_INSTALL` in the `Specific` folder if necessary
 
@@ -81,7 +81,7 @@ make sure `Specific` is writeable
 
 ---
 
-##Install CherryMusic
+## Install CherryMusic
 
 need to update instructions with <http://fomori.org/blog/?p=687>
 
@@ -143,7 +143,7 @@ navigate to appropriate port in browser
 
 ---
 
-##Install FreshRSS
+## Install FreshRSS
 
 install `php5` module dependencies
 
@@ -207,7 +207,7 @@ add following line and save (runs at 20 minutes past every hour)
 
 ---
 
-##Install Full-Text RSS
+## Install Full-Text RSS
 
 copy current version to web root
 
@@ -256,7 +256,7 @@ find relevant section and edit `username` and `password` variables
 
 ---
 
-##Install Grav
+## Install Grav
 
 download and extract a skeleton
 
@@ -283,11 +283,11 @@ change group owner of grav installation directory to `web`
 
 ---
 
-##Install Lychee
+## Install Lychee
 
 ---
 
-##Install Piwik
+## Install Piwik
 
     cd /var/www
     sudo wget http://builds.piwik.org/latest.zip
@@ -303,7 +303,7 @@ change group owner of grav installation directory to `web`
 
 ---
 
-##Install Shaarli
+## Install Shaarli
 
 navigate to web root directory
 
@@ -338,7 +338,7 @@ navigate to shaarli installation via browser to finish installation
 
 ---
 
-##Install Wallabag
+## Install Wallabag
 
 navigate to web root directory
 
@@ -443,7 +443,7 @@ finish installation
 
 ---
 
-##Install Unmark
+## Install Unmark
 
 navigate to folder containing web root
 
