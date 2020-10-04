@@ -1,4 +1,4 @@
-#Web Servers
+# Web Servers
 - [Apache](#install-apache)
     - [First Steps](#first-steps)
 - [Nginx](#install-nginx)
@@ -6,7 +6,7 @@
 
 ---
 
-##Install [Apache](http://httpd.apache.org/)
+## Install [Apache](http://httpd.apache.org/)
 
     sudo apt-get install apache2
 
@@ -30,7 +30,7 @@ load new configuration in Apache
 
 (Old Method) `sudo nano /etc/apache2/sites-available/000-default.conf` uncomment `ServerName` and replace default with top level domain name
 
-###First Steps
+### First Steps
 
 disable bots from crawling server
 
@@ -42,7 +42,7 @@ add following line and save
 
 ---
 
-##Install nginx
+## Install nginx
 add the official ppa
 
     add-apt-repository ppa:nginx/stable
@@ -54,7 +54,7 @@ install [nginx](http://nginx.org/)
     apt-get update
     apt-get install nginx
 
-###Install FastCGI Process Manager for PHP
+### Install FastCGI Process Manager for PHP
 install php-fpm
 
     apt-get install php5-fpm
