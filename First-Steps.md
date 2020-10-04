@@ -1,4 +1,4 @@
-#First Steps
+# First Steps
 
 - [Working with packages](./First-Steps#working-with-packages)
 - [Working with users](./First-Steps#working-with-users)
@@ -8,7 +8,7 @@
 
 ---
 
-##Working with packages
+## Working with packages
 
     sudo apt-get update
     sudo apt-get upgrade
@@ -19,7 +19,7 @@
 
 ---
 
-##Working with users
+## Working with users
 
 install `sudo` to allow normal users to use root commands
 
@@ -50,7 +50,7 @@ append string below to end of final `Defaults` line and save
 
 ---
 
-##Working with directories
+## Working with directories
 
 create directory
 
@@ -70,7 +70,7 @@ symlink file
 
 ---
 
-#Working with Databases
+# Working with Databases
 
 open MySQL as `root` user
 
@@ -94,7 +94,7 @@ exit MySQL
 
 ---
 
-#Working with OS
+# Working with OS
 
 check version of Ubuntu
 
