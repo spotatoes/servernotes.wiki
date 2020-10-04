@@ -25,8 +25,10 @@ add following line to the new blank `www.exmple.com.conf` file and save
 
 load new configuration in Apache
 
-    sudo a2enconf www.example.com
-    sudo service apache2 restart
+```bash
+sudo a2enconf www.example.com
+sudo service apache2 restart
+```
 
 (Old Method) `sudo nano /etc/apache2/sites-available/000-default.conf` uncomment `ServerName` and replace default with top level domain name
 
@@ -39,6 +41,24 @@ disable bots from crawling server
 add following line and save
 
     User-agent: * Disallow: /
+
+### Example .conf
+```apache
+<Virtualhost *:80>
+  ServerName rss.gripnik.com
+  ServerAlias rss.gripnik.com
+  DocumentRoot /var/www/freshrss
+
+   <Directory "/var/www/freshrss">
+        RewriteEngine On
+        Options +FollowSymLinks +Indexes
+        AllowOverride All
+    </Directory>
+
+RewriteEngine on
+RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [L,QSA,R=permanent]
+</Virtualhost>
+```
 
 ---
 
