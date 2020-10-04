@@ -1,8 +1,25 @@
 # Installing Software
 
+- [Glances](./Software#glances)
 - [Jekyll](./Software#jekyll)
 - [Let's Encrypt](./Software#install-lets-encrypt)
 - [Node.js](./Software#install-nodejs)
+
+---
+
+## Install Glances
+
+```
+sudo apt-get install python-pip
+sudo apt-get install python-dev
+sudo pip install bottle
+sudo apt-get install lm-sensors hddtemp
+sudo pip install Glances
+glances -w
+```
+
+To quit
+`Ctrl+C`
 
 ---
 
