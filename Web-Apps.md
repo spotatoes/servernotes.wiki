@@ -9,6 +9,7 @@
 - [Grav](./Web-Apps#install-grav)
 - [Lychee](./Web-Apps#install-lychee)
 - [Piwik](./Web-Apps#install-piwik)
+- [Selfoss](./Web-Apps#install-selfoss)
 - [Shaarli](./Web-Apps#install-shaarli)
 - [Wallabag](./Web-Apps#install-wallabag)
 - [Unmark](./Web-Apps#install-unmark)
@@ -299,7 +300,69 @@ change group owner of grav installation directory to `web`
     sudo curl -sS https://getcomposer.org/installer | sudo php composer.phar install
     
 
+---
 
+## Install Selfoss
+
+Notes found from 2015 - need tidying
+```
+Install php-sqlite5
+
+---
+
+Make relevant folders 777 writeable
+
+---
+
+Lots of:
+sudo service apache2 restart
+
+---
+
+Uncomment:
+#RewriteBase /selfoss
+
+---
+
+Add following to in etc/apache2/apache2.conf :
+<Directory "<document root>/selfoss" >
+AllowOverride All
+</Directory>
+
+---
+
+Create file called selfoss in /etc/cron.hourly/ with following:
+#!/bin/bash
+LOAD=$(unset LANG; uptime | awk '{ print $11 }' | sed 's/,$//' )
+if [[ $LOAD < 1 ]]
+then   
+      /usr/bin/curl -s -S -m 3300 http://127.0.0.1/selfoss/update >/dev/null
+fi
+exit 0
+
+Then make it executable with:
+sudo chmod +x /etc/cron.hourly/selfoss
+
+---
+
+In .htaccess
+Replace:
+Order deny,allow
+Deny from all
+
+with:
+Require all denied
+
+---
+
+No trailing forward slash in Wallabag link in config.ini
+
+---
+
+Not necessary:
+Add following to selfoss .htaccess file:
+Options FollowSymLinks
+```
 
 ---
 
